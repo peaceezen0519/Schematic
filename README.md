@@ -1,3 +1,5 @@
+> **This is a copy of [Schematic](https://github.com/BjoernKW/Schematic) by Björn Wilmsmann.** Go there for updates, questions and issues.
+
 # Schematic
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
